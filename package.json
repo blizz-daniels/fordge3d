@@ -1,0 +1,17 @@
+{
+  "name": "forge3d",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/editor"
+  ],
+  "scripts": {
+    "dev": "npm --workspace @forge3d/editor run dev",
+    "build": "npm --workspace @forge3d/editor run build",
+    "test:frontend": "npm --workspace @forge3d/editor run test",
+    "lint": "npm --workspace @forge3d/editor run lint"
+  },
+  "devDependencies": {
+    "@types/three": "^0.179.0"
+  }
+}
